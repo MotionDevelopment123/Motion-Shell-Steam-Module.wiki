@@ -1,1 +1,1 @@
-For more details why not visit my web page: 
+For more details why not visit my web page: [SDL Website](https://sites.google.com/view/steam-deck-launcher/)
