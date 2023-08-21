@@ -1,1 +1,3 @@
-For more details why not visit my web page: [SDL Website](https://sites.google.com/view/steam-deck-launcher/)
+[SDL Website](https://sites.google.com/view/steam-deck-launcher/)
+
+¯\_(ツ)_/¯ ヽ(ಠ_ಠ)ノ
