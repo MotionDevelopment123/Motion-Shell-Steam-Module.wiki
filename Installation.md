@@ -7,7 +7,6 @@ This page will guide you through how to install SDL.
 3. From the new account run the SDL Installer
 4. Once the installer has completed, logout and back in to start using SDL
 
-## FAQ
 ### Change where SDL looks for Steam
 By default SDL is set the to the default Steam location, if you chose to install Steam to a different location then please go to `C:\Steam Deck Launcher` and edit `STEAM.LOCATION` file using a text editor such as Notepad
 
