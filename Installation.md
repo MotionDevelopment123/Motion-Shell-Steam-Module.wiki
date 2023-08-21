@@ -1,4 +1,10 @@
+> You can also view this information on the SDL website: https://sites.google.com/view/steam-deck-launcher/help/installation
+
 This page will guide you through how to install SDL.
+
+**DO NOT INSTALL THIS TO YOUR PRIMARY PC ACCOUNT, ONLY RUN THE INSTALLER AND UNINSTALLER FROM A SECONDARY ACCOUNT!**
+
+This program will change the Windows shell to start Steam in Big Picture mode (Deck like UI) and then restore the Windows Shell or another action of your choice when you quit it. 
 
 ## Step by step guide:
 1. Create a 2nd PC account, this account does not require admin rights (information on how to do this [here](https://support.microsoft.com/en-us/windows/create-a-local-user-or-administrator-account-in-windows-20de74e0-ac7f-3502-a866-32915af2a34d))
