@@ -1,4 +1,3 @@
-# Installing SDL
 This page will guide you through how to install SDL.
 
 ## Step by step guide:
