@@ -13,7 +13,7 @@ This program will change the Windows shell to start Steam in Big Picture mode (D
 4. Once the installer has completed, logout and back in to start using SDL
 
 ### Change where SDL looks for Steam
-By default SDL is set to the default Steam location, if you chose to install Steam to a different location then please go to `C:\Steam Deck Launcher\` and open `STEAM.LOCATION` with a text editor such as Notepad (Included with windows) or [Notepad++](https://notepad-plus-plus.org/) enter the full path to your `.EXE` using quotation marks `""` around any folders with spaces in the name.
+By default SDL is set to the default Steam location, if you installed Steam to a different location then please go to `C:\Steam Deck Launcher\` and open `STEAM.LOCATION` with a text editor such as Notepad (Included with windows) or [Notepad++](https://notepad-plus-plus.org/), enter the full path to your `.EXE` using quotation marks `""` around any folders with spaces in the name.
 
 ### Change what SDL does when Steam is closed
 When you close Steam the Windows Shell will be launched, you can change what SDL does instead such as logging out of the account (Set `CLOSED.LOCATION` to `SHUTDOWN -L`) or opening a alternative program by going to `C:\Steam Deck Launcher` and editing `CLOSED.LOCATION` file using a text editor such as Notepad or [Notepad++](https://notepad-plus-plus.org/), make sure you use quotation marks `""` around any folders with spaces in the name.
